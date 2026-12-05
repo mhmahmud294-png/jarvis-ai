@@ -90,7 +90,7 @@ function listen(){
  send();
  };
  rec.onerror=e=>status.textContent="VOICE ERROR: "+e.error;
- rec.onend=()=>{if(status.textContent==="LISTENING...")status.textContent="SYSTEM ONLINE"};
+ rec.onend=()=> {if(status.textContent==="LISTENING...")status.textContent="SYSTEM ONLINE"};
  rec.start();
 }
 input.addEventListener("keydown",e=>{if(e.key==="Enter")send()});
